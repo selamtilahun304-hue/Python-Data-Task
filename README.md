@@ -1,2 +1,15 @@
-# Python-Data-Task
-Python EDA project using the Titanic dataset to analyze survival trends. Includes a custom 15-row DataFrame with specialized indexing, data cleaning (handling missing values &amp; dropping Cabin), and statistical analysis using group by() to identify key survival probability factors. 
+# Python Data Task - Titanic Analysis
+
+## Project Overview
+This project involves creating a custom dataset from a Python dictionary and performing exploratory data analysis on the Titanic passenger dataset.
+
+## How to Run
+1. Ensure pandas is installed (pip install pandas).
+2. Place train.csv in the same directory as task_3.py.
+3. Run the script: python task_3.py
+
+## Requirements Fulfilled
+- Custom DataFrame with 15 rows and 5 columns.
+- Data cleaning (filling missing Age/Embarked, dropping Cabin).
+- Survival analysis by Gender and Class.
+- Filtering for specific passenger groups.
